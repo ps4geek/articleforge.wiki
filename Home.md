@@ -1,1 +1,1 @@
-Welcome to the articleforge wiki!
+Check out the latest https://github.com/ps4geek/articleforge/wiki/%E2%9C%85-Article-Forge-vs-Spin-Rewriter:-Comparison-Checklist
