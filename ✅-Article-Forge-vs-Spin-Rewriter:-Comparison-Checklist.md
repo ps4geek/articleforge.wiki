@@ -26,7 +26,7 @@ Feature / Capability | Article Forge | Spin Rewriter
 <h3>🏁 <strong>Quick Summary:</strong></h3>
 <ul>
 <li>
-<p><strong>Use Article Forge</strong> if you need completely new articles from scratch, especially for SEO blogs or niche sites.</p>
+<p><strong>Use Article Forge</strong> if you need completely new articles from scratch, especially for SEO blogs or niche sites.</p> <a href="https://www.articleforge.com/?ref=0cc97f">Cbeck out this tool here</a>
 </li>
 <li>
 <p><strong>Use Spin Rewriter</strong> if you already have base content and want to create multiple versions for distribution, link building, or variation.</p> <a href="https://www.spinrewriter.com/?ref=b756">Check out this tool here</a>
